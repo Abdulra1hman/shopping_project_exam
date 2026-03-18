@@ -55,7 +55,7 @@ class ShopProvider with ChangeNotifier {
       price -= price * 0.10;
     }
     price +=
-        price * 0.14; //solve "the calclute VAT rate before price calculation"
+        price * 0.14; //solve "the calclute VAT rate after price calculation"
     return price;
   }
 
